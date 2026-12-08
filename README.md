@@ -1,13 +1,32 @@
-# FACE Website — Faith in Actions by Christ Example
+# FACE Rwanda
 
-This repository contains the web application for **FACE** (*Faith in Actions by Christ Example* / *La Foi en Actions par Christ comme Exemple*), a non-governmental Rwandan organization officially launched on **January 19, 2026**, dedicated to putting faith into action (James 2:17–18) through sustainable community development and environmental stewardship[cite: 1, 2].
+The website for **FACE** (*Faith in Actions by Christ Example* / *La Foi en Actions par Christ comme Exemple*), a Rwandan non-governmental organization officially launched on **January 19, 2026**. FACE puts Christian faith into action through community empowerment and environmentally sustainable initiatives.
 
-## Overview
+The homepage introduces FACE's vision and mission, early education and family livelihood initiatives, the communities it serves, and ways to get involved. Work starts in **Kanjongo Sector, Nyamasheke District, Rwanda**, with potential to expand across Rwanda and other African countries.
 
-FACE works to restore a bright future for vulnerable people—particularly youth, women, teenage mothers, survivors of gender-based violence, and people with disabilities—starting in **Kanjongo Sector, Nyamasheke District, Rwanda**, with a vision to grow across Rwanda and potentially other parts of Africa[cite: 1, 2]. Its initiatives span vocational trade guidance, midday school meals for low-income children, family and parent economic empowerment, faith-rooted character building, and eco-friendly practices delivered through community-selected volunteers and partnerships with national ministries, local authorities (including JADF), schools, health facilities, and faith/civil society organizations[cite: 1, 2].
+## Project structure
 
-## Site Structure
+```text
+public/
+  images/             Static images
+src/
+  components/         Reusable homepage sections and icons
+  pages/              Next.js Pages Router routes
+  styles/             Global styles and responsive design
+```
 
-- **Home** (this page/module): Introduces FACE's identity, vision and mission, core activities and early initiatives, operating areas and beneficiaries, and calls to action linking to About Us and Contact Us[cite: 1, 2].
-- **About Us**: Covers FACE's background, vision, mission, detailed activities, beneficiaries, volunteer delivery model, and government/institutional partnerships[cite: 1, 2].
-- **Contact Us**: Provides ways to reach FACE (website, telephone, social media, email, and inquiry form) along with its base in **Nyamasheke, Kanjongo**[cite: 2].
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+Run a production build and type check with:
+
+```bash
+npm run build
+npm run typecheck
+```
+
+The homepage portrait is by nana o. via [Unsplash](https://unsplash.com/photos/boy-smiling-LPaeGH0xHgw) and is used under the [Unsplash License](https://unsplash.com/license).
