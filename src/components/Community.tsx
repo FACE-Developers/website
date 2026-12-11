@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowIcon, CheckIcon, PinIcon } from "./Icons";
 
 const people = [
@@ -34,9 +35,9 @@ export default function Community() {
             Community-selected volunteers serve with integrity, compassion,
             and hope.
           </p>
-          <a className="inline-link" href="#about">
+          <Link className="inline-link" href="/about">
             Learn more about FACE <ArrowIcon diagonal />
-          </a>
+          </Link>
         </div>
 
         <aside className="location-card" aria-label="Where we work">

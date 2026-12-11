@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowIcon, PinIcon } from "./Icons";
 
 const contactItems = [
@@ -19,9 +20,9 @@ export default function ContactSection() {
               Protect vulnerable children and youth, build caring households,
               and safeguard the environment—together, with faith and hope.
             </p>
-            <a className="button button-light" href="#contact-details">
+            <Link className="button button-light" href="/contact">
               Get in touch <ArrowIcon diagonal />
-            </a>
+            </Link>
           </div>
           <div className="contact-decoration" aria-hidden="true">
             <svg viewBox="0 0 220 220" fill="none">

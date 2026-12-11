@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { ArrowIcon, PinIcon } from "./Icons";
 
 export default function Hero() {
@@ -31,12 +32,12 @@ export default function Hero() {
             <cite>James 2:18</cite>
           </blockquote>
           <div className="hero-actions">
-            <a className="button button-primary" href="#contact">
+            <Link className="button button-primary" href="/contact">
               Get Involved <ArrowIcon />
-            </a>
-            <a className="text-button" href="#programs">
+            </Link>
+            <Link className="text-button" href="/programs">
               See our programs <ArrowIcon />
-            </a>
+            </Link>
           </div>
           <p className="hero-location">
             <PinIcon />
