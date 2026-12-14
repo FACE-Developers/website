@@ -1,7 +1,7 @@
 import Head from "next/head";
-import Link from "next/link";
 import SiteFooter from "../components/SiteFooter";
 import SiteHeader from "../components/SiteHeader";
+import VisionMission from "../components/VisionMission";
 
 export default function AboutPage() {
   return (
@@ -25,16 +25,7 @@ export default function AboutPage() {
             </p>
           </div>
         </section>
-        <section className="simple-page-section">
-          <div className="container">
-            <p>
-              Our vision and mission shape every initiative, from helping
-              children access education to supporting families as they build
-              resilience and self-reliance.
-            </p>
-            <Link className="inline-link" href="/#about">Explore our vision and mission</Link>
-          </div>
-        </section>
+        <VisionMission />
       </main>
       <SiteFooter />
     </>

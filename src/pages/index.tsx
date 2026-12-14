@@ -3,11 +3,9 @@ import Community from "../components/Community";
 import ContactSection from "../components/ContactSection";
 import FAQSection from "../components/FAQSection";
 import Hero from "../components/Hero";
-import Programs from "../components/Programs";
 import ScriptureBand from "../components/ScriptureBand";
 import SiteFooter from "../components/SiteFooter";
 import SiteHeader from "../components/SiteHeader";
-import VisionMission from "../components/VisionMission";
 
 export default function HomePage() {
   return (
@@ -24,8 +22,6 @@ export default function HomePage() {
       <main>
         <Hero />
         <ScriptureBand />
-        <VisionMission />
-        <Programs />
         <Community />
         <FAQSection />
         <ContactSection />
