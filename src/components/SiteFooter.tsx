@@ -5,8 +5,7 @@ export default function SiteFooter() {
     <footer className="site-footer">
       <div className="container footer-inner">
         <Link className="footer-brand" href="/">
-          <strong>FACE</strong>
-          <span>Faith in Actions by Christ Example</span>
+          <img className="footer-logo" src="/images/face-logo.png" alt="FACE — Faith in Actions by Christ Example" />
         </Link>
         <p>Faith in action. Hope for tomorrow.</p>
         <div className="footer-links">

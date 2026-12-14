@@ -75,53 +75,14 @@ svg {
   min-width: 230px;
   display: inline-flex;
   align-items: center;
-  gap: 10px;
 }
 
-.brand-mark {
-  width: 49px;
-  height: 49px;
+.brand-logo {
+  width: 150px;
+  height: 82px;
+  object-fit: contain;
+  object-position: left center;
   flex: none;
-  color: var(--forest);
-}
-
-.brand-mark svg {
-  width: 100%;
-  height: 100%;
-}
-
-.brand-mark circle {
-  stroke: currentColor;
-  stroke-width: 1.5;
-}
-
-.brand-mark path:first-of-type {
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-width: 2;
-}
-
-.brand-mark path:last-of-type {
-  fill: #4a8d62;
-}
-
-.brand-copy {
-  display: grid;
-  gap: 3px;
-}
-
-.brand-copy strong,
-.footer-brand strong {
-  color: #17613c;
-  font: 800 24px/1 var(--sans);
-  letter-spacing: .04em;
-}
-
-.brand-copy span,
-.footer-brand span {
-  color: #53665b;
-  font-size: 9px;
-  letter-spacing: .015em;
 }
 
 .main-nav {
@@ -1034,16 +995,14 @@ svg {
 
 .footer-brand {
   display: grid;
-  gap: 3px;
   justify-self: start;
 }
 
-.footer-brand strong {
-  font-size: 18px;
-}
-
-.footer-brand span {
-  font-size: 8px;
+.footer-logo {
+  width: 150px;
+  height: 82px;
+  object-fit: contain;
+  object-position: left center;
 }
 
 .footer-inner > p {
@@ -1281,11 +1240,6 @@ svg {
     min-width: 190px;
   }
 
-  .brand-copy span {
-    max-width: 150px;
-    font-size: 8px;
-  }
-
   .main-nav {
     gap: 20px;
     font-size: 14px;
@@ -1369,18 +1323,9 @@ svg {
     min-width: 0;
   }
 
-  .brand-mark {
-    width: 43px;
-    height: 43px;
-  }
-
-  .brand-copy strong {
-    font-size: 21px;
-  }
-
-  .brand-copy span {
-    max-width: none;
-    font-size: 8px;
+  .brand-logo {
+    width: 130px;
+    height: 72px;
   }
 
   .header-cta {
@@ -1717,22 +1662,9 @@ svg {
     width: calc(100% - 32px);
   }
 
-  .brand {
-    gap: 7px;
-  }
-
-  .brand-mark {
-    width: 37px;
-    height: 37px;
-  }
-
-  .brand-copy strong {
-    font-size: 18px;
-  }
-
-  .brand-copy span {
-    max-width: 143px;
-    font-size: 7px;
+  .brand-logo {
+    width: 118px;
+    height: 65px;
   }
 
   .header-cta {

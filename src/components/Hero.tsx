@@ -56,16 +56,6 @@ export default function Hero() {
               className="hero-image"
             />
           </div>
-          <figcaption className="photo-credit">
-            <span>Every child deserves the chance to learn.</span>
-            <a
-              href="https://unsplash.com/photos/boy-smiling-LPaeGH0xHgw"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Photo by nana o. / Unsplash
-            </a>
-          </figcaption>
         </figure>
       </div>
     </section>
