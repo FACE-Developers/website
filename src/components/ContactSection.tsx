@@ -2,10 +2,9 @@ import Link from "next/link";
 import { ArrowIcon, PinIcon } from "./Icons";
 
 const contactItems = [
-  ["Website", "Coming soon"],
-  ["Telephone", "Coming soon"],
-  ["Social media", "Coming soon"],
-  ["Email address", "Coming soon"],
+  ["Website", "www.faceimpact.org"],
+  ["Telephone", "+250 788 405 461"],
+  ["Email address", "faithinaction@gmail.com"],
 ];
 
 export default function ContactSection() {
