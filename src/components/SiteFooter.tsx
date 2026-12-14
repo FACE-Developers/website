@@ -14,7 +14,7 @@ export default function SiteFooter() {
           <Link href="/contact">Contact Us</Link>
         </div>
         <span className="footer-languages">Kinyarwanda · Français · English</span>
-        <span className="copyright">© 2026 FACE Rwanda</span>
+        <span className="copyright">© 2026 FACE Impact</span>
       </div>
     </footer>
   );
