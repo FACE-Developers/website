@@ -48,7 +48,7 @@ export default function Hero() {
         <figure className="hero-visual">
           <div className="hero-photo">
             <Image
-              src="/images/hero-student.jpg"
+              src="/images/hero-student.png"
               alt="A smiling schoolboy in a yellow shirt with his backpack"
               fill
               priority
