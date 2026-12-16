@@ -11,7 +11,7 @@ export default function HomePage() {
   return (
     <>
       <Head>
-        <title>FACE Rwanda | Faith in Actions by Christ Example</title>
+        <title>FACE Impact | Faith in Actions by Christ Example</title>
         <meta
           name="description"
           content="FACE puts Christian faith into action, helping vulnerable people build brighter futures through education, community empowerment, and care for the environment."

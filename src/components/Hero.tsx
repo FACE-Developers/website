@@ -7,13 +7,9 @@ export default function Hero() {
     <section className="hero-section" id="home" aria-labelledby="hero-title">
       <div className="hero-inner container">
         <div className="hero-copy">
-          <p className="eyebrow hero-eyebrow">
-            <span className="eyebrow-rule" />
-            Kanjongo, Rwanda <span className="eyebrow-dot">•</span> Faith in action
-          </p>
           <h1 id="hero-title">
             <span className="hero-title-main">Saved to Serve.</span>
-            <span className="hero-title-accent">Creating Lasting Impact.</span>
+            <span className="hero-title-accent">Instill Lasting Impact.</span>
           </h1>
           <p className="hero-identity">
             <strong>FACE</strong> — Faith in Actions by Christ Example
@@ -25,7 +21,7 @@ export default function Hero() {
             environmentally sustainable action.
           </p>
           <p className="launch-date">
-            Officially launched <strong>January 19, 2026</strong>
+            Officially launched <strong>January 19, 2027</strong>
           </p>
           <blockquote className="hero-verse">
             <p>Let faith be seen in the good we do.</p>
@@ -41,7 +37,7 @@ export default function Hero() {
           </div>
           <p className="hero-location">
             <PinIcon />
-            Starting in Kanjongo Sector, Nyamasheke District
+            Center of our action in Kanjongo Sector, Nyamasheke District
           </p>
         </div>
 

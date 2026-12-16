@@ -7,7 +7,7 @@ export default function AboutPage() {
   return (
     <>
       <Head>
-        <title>About Us | FACE Rwanda</title>
+        <title>About Us | FACE Impact</title>
         <meta name="description" content="Learn about FACE Rwanda's vision, mission, values, and community-led approach." />
       </Head>
       <SiteHeader />
