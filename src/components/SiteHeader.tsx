@@ -10,7 +10,7 @@ export default function SiteHeader() {
     <header className="site-header">
       <div className="header-inner container">
         <Link className="brand" href="/" aria-label="FACE — Home">
-          <img className="brand-logo" src="/images/face-logo.png" alt="" />
+          <img className="brand-logo" src="/images/Horizontal__FACE LOGO_page-0001.png" alt="FACE Logo" />
         </Link>
 
         <nav className="main-nav" aria-label="Main navigation">
