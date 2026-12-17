@@ -16,9 +16,7 @@ export default function Hero() {
             <span>La Foi en Actions par Christ comme Exemple</span>
           </p>
           <p className="hero-description">
-            We help vulnerable children and families build brighter futures
-            through education, practical skills, compassionate care, and
-            environmentally sustainable action.
+          Building brighter futures for vulnerable children and families through quality education, skills development, compassionate care, and sustainable community initiatives.
           </p>
           <p className="launch-date">
             Officially launched <strong>January 19, 2027</strong>
